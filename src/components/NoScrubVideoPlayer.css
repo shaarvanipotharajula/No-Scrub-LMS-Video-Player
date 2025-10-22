@@ -1,0 +1,40 @@
+/* Basic wrapper styling */
+.no-scrub-wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Modern dark theme look */
+.plyr--video {
+  --plyr-color-main: #ff0000; /* YouTube red accent */
+  background: #000;
+}
+
+/* Disable progress bar interaction */
+.plyr__progress {
+  pointer-events: none !important;
+  cursor: not-allowed;
+  opacity: 0.9;
+}
+
+/* Make controls more compact and sleek */
+.plyr__controls {
+  background: rgba(15, 15, 15, 0.85);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 8px 14px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .no-scrub-wrapper {
+    width: 100%;
+    margin: 20px 0;
+  }
+  .plyr__controls {
+    font-size: 0.9rem;
+    padding: 6px 10px;
+  }
+}
